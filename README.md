@@ -64,7 +64,7 @@ A full-stack stock screener built around Peter Lynch's rule of thumb: **buy comp
 
 ```bash
 git clone https://github.com/Jordan-ship443/stock-analysis.git
-cd stocklens
+cd stocklens-analysis
 docker compose up --build
 ```
 
