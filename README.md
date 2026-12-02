@@ -63,7 +63,7 @@ A full-stack stock screener built around Peter Lynch's rule of thumb: **buy comp
 **Requirements:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) (includes Docker Compose). No API keys and no AWS account are needed.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Jordan-ship443/stock-analysis.git
 cd stocklens
 docker compose up --build
 ```
@@ -313,7 +313,7 @@ With Docker Compose, remove the `DYNAMODB_ENDPOINT` line under `backend` and add
 ## Project structure
 
 ```
-stocklens/
+stock-analysis/
 ├── docker-compose.yml          # dynamodb-local + backend + frontend
 ├── .env.example                # optional overrides
 ├── .github/workflows/ci.yml    # tests + build on every push
