@@ -11,7 +11,11 @@ A full-stack stock screener built around Peter Lynch's rule of thumb: **buy comp
 
 ---
 
-## Contents
+![StockLens paper prototype](docs/paper-prototype.png)
+
+Paper prototype: [docs/paper-prototype.pdf](docs/paper-prototype.pdf)
+
+
 
 1. [Features](#features)
 2. [Quick start (Docker)](#quick-start-docker)
