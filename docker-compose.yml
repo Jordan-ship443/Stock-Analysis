@@ -1,7 +1,6 @@
 # One command runs everything:  docker compose up --build
 #   Frontend  -> http://localhost:3000
 #   API docs  -> http://localhost:8080/docs
-#   DynamoDB  -> http://localhost:8000 (DynamoDB Local, no AWS account needed)
 
 services:
   dynamodb:
