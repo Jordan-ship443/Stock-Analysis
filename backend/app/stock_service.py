@@ -20,7 +20,7 @@ from typing import Any, Callable, Optional
 
 from . import metrics
 
-logger = logging.getLogger("stocklens")
+logger = logging.getLogger("stocklookup")
 
 TICKER_PATTERN = re.compile(r"^[A-Z0-9][A-Z0-9.\-]{0,9}$")
 

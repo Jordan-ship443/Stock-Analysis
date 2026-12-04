@@ -23,8 +23,8 @@ export function AuthProvider({ children }) {
   // The API layer fires this when the server rejects an expired token.
   useEffect(() => {
     const onLogout = () => setUsername(null);
-    window.addEventListener("stocklens:logout", onLogout);
-    return () => window.removeEventListener("stocklens:logout", onLogout);
+    window.addEventListener("stocklookup:logout", onLogout);
+    return () => window.removeEventListener("stocklookup:logout", onLogout);
   }, []);
 
   const value = useMemo(

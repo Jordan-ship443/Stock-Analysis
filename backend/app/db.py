@@ -2,11 +2,11 @@
 
 Tables
 ------
-stocklens-users
+stocklookup-users
     PK  username (S)
     attributes: passwordHash, createdAt
 
-stocklens-favorites
+stocklookup-favorites
     PK  userId (S)     - the username of the owner
     SK  ticker (S)
     attributes: name, sector, industry, addedAt

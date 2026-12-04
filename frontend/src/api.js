@@ -1,8 +1,8 @@
-// Thin wrapper around fetch for the StockLens API.
+// Thin wrapper around fetch for the StockLookup API.
 // All requests go to /api, which Vite (dev) or nginx (Docker) forwards to the backend.
 
-const TOKEN_KEY = "stocklens.token";
-const USER_KEY = "stocklens.user";
+const TOKEN_KEY = "stocklookup.token";
+const USER_KEY = "stocklookup.user";
 
 export class ApiError extends Error {
   constructor(message, status) {
@@ -84,7 +84,7 @@ export async function request(path, { method = "GET", body, auth = false } = {})
   if (!response.ok) {
     if (response.status === 401 && token) {
       session.clear();
-      window.dispatchEvent(new Event("stocklens:logout"));
+      window.dispatchEvent(new Event("stocklookup:logout"));
     }
     throw new ApiError(errorMessage(data, response.status), response.status);
   }

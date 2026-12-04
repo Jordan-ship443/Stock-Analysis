@@ -1,4 +1,4 @@
-"""StockLens API entry point.
+"""StockLookup API entry point.
 
 Run locally:  uvicorn app.main:app --reload --port 8080
 """
@@ -15,7 +15,7 @@ from .dependencies import get_db
 from .routes import auth, favorites, stocks
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-logger = logging.getLogger("stocklens")
+logger = logging.getLogger("stocklookup")
 
 
 def _create_tables_with_retry(attempts: int = 10, delay: float = 2.0) -> None:
@@ -43,7 +43,7 @@ async def lifespan(_app: FastAPI):
 def create_app(run_lifespan: bool = True) -> FastAPI:
     settings = get_settings()
     app = FastAPI(
-        title="StockLens API",
+        title="StockLookup API",
         description="Peter Lynch style stock screener: growth rate, P/E and PEG.",
         version="1.0.0",
         lifespan=lifespan if run_lifespan else None,

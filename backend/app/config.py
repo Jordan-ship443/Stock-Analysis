@@ -9,7 +9,7 @@ import os
 import secrets
 from dataclasses import dataclass, field
 
-logger = logging.getLogger("stocklens")
+logger = logging.getLogger("stocklookup")
 
 
 def _bool(value: str | None, default: bool) -> bool:
@@ -37,9 +37,9 @@ class Settings:
     dynamodb_endpoint: str | None = field(
         default_factory=lambda: os.getenv("DYNAMODB_ENDPOINT") or None
     )
-    users_table: str = field(default_factory=lambda: os.getenv("USERS_TABLE", "stocklens-users"))
+    users_table: str = field(default_factory=lambda: os.getenv("USERS_TABLE", "stocklookup-users"))
     favorites_table: str = field(
-        default_factory=lambda: os.getenv("FAVORITES_TABLE", "stocklens-favorites")
+        default_factory=lambda: os.getenv("FAVORITES_TABLE", "stocklookup-favorites")
     )
     create_tables: bool = field(
         default_factory=lambda: _bool(os.getenv("CREATE_TABLES"), True)

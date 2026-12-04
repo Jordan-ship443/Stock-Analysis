@@ -13,7 +13,7 @@ export default function NavBar() {
   return (
     <nav className="navbar">
       <Link to="/" className="brand">
-        <span className="brand-mark" aria-hidden="true">▲</span> StockLens
+        <span className="brand-mark" aria-hidden="true">▲</span> StockLookup
       </Link>
       <div className="nav-links">
         <NavLink to="/" end>

@@ -1,4 +1,4 @@
-# StockLens
+# StockLookup
 
 A full-stack stock screener built around Peter Lynch's rule of thumb: **buy companies whose P/E ratio is lower than their earnings growth rate**. Enter a ticker to see its 1-year net income growth, its P/E ratio and its PEG ratio. Save favorites to DynamoDB, filter them by sector or industry, and open an in-depth page with analyst price targets, upcoming earnings, industry peers and the latest news.
 
@@ -11,7 +11,7 @@ A full-stack stock screener built around Peter Lynch's rule of thumb: **buy comp
 
 ---
 
-![StockLens paper prototype](docs/paper-prototype.png)
+![StockLookup paper prototype](docs/paper-prototype.png)
 
 Paper prototype: [docs/paper-prototype.pdf](docs/paper-prototype.pdf)
 
@@ -211,7 +211,7 @@ PEG = P/E ÷ Growth Rate
 
 ## DynamoDB design
 
-**`stocklens-users`**
+**`stocklookup-users`**
 
 | Key          | Type | Notes          |
 | ------------ | ---- | -------------- |
@@ -219,7 +219,7 @@ PEG = P/E ÷ Growth Rate
 | `passwordHash`  | S | bcrypt         |
 | `createdAt`     | S | ISO timestamp  |
 
-**`stocklens-favorites`**
+**`stocklookup-favorites`**
 
 | Key            | Type | Notes                                      |
 | -------------- | ---- | ------------------------------------------ |
@@ -294,8 +294,8 @@ Every setting has a working default; nothing has to be set. To override, set env
 | -------------------- | ----------------------------------------- | ------- |
 | `DYNAMODB_ENDPOINT`  | *(empty → AWS)*; `http://dynamodb:8000` in Compose | DynamoDB Local URL |
 | `AWS_REGION`         | `us-east-1`                               | AWS region |
-| `USERS_TABLE`        | `stocklens-users`                         | Users table name |
-| `FAVORITES_TABLE`    | `stocklens-favorites`                     | Favorites table name |
+| `USERS_TABLE`        | `stocklookup-users`                         | Users table name |
+| `FAVORITES_TABLE`    | `stocklookup-favorites`                     | Favorites table name |
 | `CREATE_TABLES`      | `true`                                    | Create tables on startup |
 | `JWT_SECRET`         | *(random each start)*                     | Token signing key; set it so logins survive restarts |
 | `JWT_EXPIRE_MINUTES` | `720`                                     | Session length (12 h) |
