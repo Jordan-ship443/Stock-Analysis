@@ -63,7 +63,7 @@ A full-stack stock screener built around Peter Lynch's rule of thumb: **buy comp
 **Requirements:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) (includes Docker Compose). No API keys and no AWS account are needed.
 
 ```bash
-git clone https://github.com/Jordan-ship443/stock-analysis.git
+git clone https://github.com/Jordan-ship443/Stock-Analysis.git
 cd Stock-Analysis
 docker compose up --build
 ```
